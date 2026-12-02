@@ -17,3 +17,11 @@ h1 {
 h2 {
   font-size: 1.8em;
 }
+
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: auto;
+  font-style: normal;
+}
