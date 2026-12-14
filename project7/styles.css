@@ -293,3 +293,9 @@ thead th {
     flex: 1 1 20%;  
   }
 }
+
+.card img.fit {
+  object-fit: contain;
+  background-color: white;
+  padding: 0.5rem;
+}
