@@ -198,9 +198,13 @@ footer {
   .button {
     flex: 0 1 35%;   
   }
+
   .panel-grid {
-    flex-direction: row;
-    flex-wrap: wrap;
+    grid-template-columns: 1fr 1fr;   
+  }
+
+  .panel.wide {
+    grid-column: 1 / -1; 
   }
 
   .panel {
@@ -242,8 +246,8 @@ footer {
 
 
 .panel-grid {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr;  
   gap: 1.5rem;
   padding: 1.5rem;
 }
