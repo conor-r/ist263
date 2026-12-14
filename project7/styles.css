@@ -204,15 +204,15 @@ footer {
   }
 
   .panel {
-    flex: 1 1 45%;   /* 2 per row */
+    flex: 1 1 45%; 
   }
 
   .panel.wide {
-    flex-basis: 100%;   /* table spans the full width */
+    flex-basis: 100%;   
   }
 }
 
-/* Skip link: hidden until a keyboard user tabs to it */
+
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -227,20 +227,20 @@ footer {
   left: 0;
 }
 
-/* White space around content on wide screens */
+
 .container {
   max-width: 1000px;
-  margin: 0 auto;      /* centers it */
+  margin: 0 auto;      
   padding: 0 1rem;
 }
-/* Icons in home page cards: show the whole icon instead of cropping */
+
 .card img.icon {
   object-fit: contain;
   padding: 1.5rem;
   background-color: #f2f3f3;
 }
 
-/* Card grid for the services and comparisons pages */
+
 .panel-grid {
   display: flex;
   flex-direction: column;
@@ -264,7 +264,7 @@ footer {
 
 /* Table */
 .table-wrap {
-  overflow-x: auto;   /* lets the table scroll sideways on small phones */
+  overflow-x: auto;   
 }
 
 table {
